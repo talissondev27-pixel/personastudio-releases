@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T22:46:52.242Z",
+  "updatedAt": "2026-12-18T22:48:51.733Z",
   "templates": [
     {
       "updatedAt": "2026-12-18T20:58:26.761Z",
@@ -51,6 +51,85 @@
           "durationMode": "full"
         }
       ]
+    },
+    {
+      "id": "tpl_1797634131226_ijxr",
+      "name": "PADRÃO",
+      "texts": [
+        {
+          "x": 380,
+          "fontSize": 50,
+          "text": "222",
+          "color": "#FFFFFF",
+          "startSec": 0,
+          "y": 296,
+          "scope": "from-prehook",
+          "durationSec": 5,
+          "style": "outline",
+          "durationMode": "full"
+        },
+        {
+          "x": 700,
+          "fontSize": 50,
+          "text": "222",
+          "color": "#FFFFFF",
+          "startSec": 0,
+          "y": 296,
+          "scope": "from-prehook",
+          "durationSec": 5,
+          "style": "outline",
+          "durationMode": "full"
+        },
+        {
+          "text": "11:11",
+          "x": 380,
+          "y": 1481,
+          "fontSize": 50,
+          "color": "#FFFFFF",
+          "style": "outline",
+          "scope": "hook-body",
+          "startSec": 0,
+          "durationMode": "full",
+          "durationSec": 5
+        },
+        {
+          "text": "11:11",
+          "x": 700,
+          "y": 1481,
+          "fontSize": 50,
+          "color": "#FFFFFF",
+          "style": "outline",
+          "scope": "hook-body",
+          "startSec": 0,
+          "durationMode": "full",
+          "durationSec": 5
+        },
+        {
+          "text": "2027",
+          "x": 540,
+          "y": 1373,
+          "fontSize": 50,
+          "color": "#FFD700",
+          "style": "outline",
+          "scope": "hook-body",
+          "startSec": 0,
+          "durationMode": "full",
+          "durationSec": 5
+        },
+        {
+          "text": "The 2027 Prosperity Portal is open for you, \nhere's how to enter🤑",
+          "x": 540,
+          "y": 442,
+          "fontSize": 50,
+          "color": "#FFD700",
+          "style": "outline",
+          "scope": "hook-body",
+          "startSec": 0,
+          "durationMode": "full",
+          "durationSec": 5
+        }
+      ],
+      "updatedAt": "2026-12-18T22:48:51.226Z"
     }
   ]
 }
