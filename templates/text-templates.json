@@ -1,56 +1,123 @@
 {
-    "updatedAt":  "2026-12-18T20:58:26.761Z",
-    "templates":  [
-                      {
-                          "updatedAt":  "2026-12-18T20:58:26.761Z",
-                          "name":  "Números 222 + 555 (Laterais)",
-                          "id":  "tpl_num_222_555",
-                          "texts":  [
-                                        {
-                                            "x":  185,
-                                            "fontSize":  96,
-                                            "text":  "222",
-                                            "color":  "#FFFFFF",
-                                            "startSec":  0,
-                                            "y":  525,
-                                            "scope":  "from-prehook",
-                                            "durationSec":  5,
-                                            "style":  "outline",
-                                            "durationMode":  "full"
-                                        },
-                                        {
-                                            "x":  895,
-                                            "fontSize":  96,
-                                            "text":  "555",
-                                            "color":  "#FFFFFF",
-                                            "startSec":  0,
-                                            "y":  525,
-                                            "scope":  "from-prehook",
-                                            "durationSec":  5,
-                                            "style":  "outline",
-                                            "durationMode":  "full"
-                                        }
-                                    ]
-                      },
-                      {
-                          "updatedAt":  "2026-12-18T20:58:26.761Z",
-                          "name":  "Número 111 (Esquerda)",
-                          "id":  "tpl_num_111",
-                          "texts":  [
-                                        {
-                                            "x":  185,
-                                            "fontSize":  96,
-                                            "text":  "111",
-                                            "color":  "#FFFFFF",
-                                            "startSec":  0,
-                                            "y":  525,
-                                            "scope":  "from-prehook",
-                                            "durationSec":  5,
-                                            "style":  "outline",
-                                            "durationMode":  "full"
-                                        }
-                                    ]
-                      }
-                  ],
-    "version":  1
+  "version": 1,
+  "updatedAt": "2026-12-18T21:44:12.186Z",
+  "templates": [
+    {
+      "updatedAt": "2026-12-18T20:58:26.761Z",
+      "name": "Números 222 + 555 (Laterais)",
+      "id": "tpl_num_222_555",
+      "texts": [
+        {
+          "x": 185,
+          "fontSize": 96,
+          "text": "222",
+          "color": "#FFFFFF",
+          "startSec": 0,
+          "y": 525,
+          "scope": "from-prehook",
+          "durationSec": 5,
+          "style": "outline",
+          "durationMode": "full"
+        },
+        {
+          "x": 895,
+          "fontSize": 96,
+          "text": "555",
+          "color": "#FFFFFF",
+          "startSec": 0,
+          "y": 525,
+          "scope": "from-prehook",
+          "durationSec": 5,
+          "style": "outline",
+          "durationMode": "full"
+        }
+      ]
+    },
+    {
+      "updatedAt": "2026-12-18T20:58:26.761Z",
+      "name": "Número 111 (Esquerda)",
+      "id": "tpl_num_111",
+      "texts": [
+        {
+          "x": 185,
+          "fontSize": 96,
+          "text": "111",
+          "color": "#FFFFFF",
+          "startSec": 0,
+          "y": 525,
+          "scope": "from-prehook",
+          "durationSec": 5,
+          "style": "outline",
+          "durationMode": "full"
+        }
+      ]
+    },
+    {
+      "id": "tpl_1797630251740_c7a4",
+      "name": "PADRÃO",
+      "texts": [
+        {
+          "x": 380,
+          "fontSize": 98,
+          "text": "222",
+          "color": "#FFFFFF",
+          "startSec": 0,
+          "y": 343,
+          "scope": "from-prehook",
+          "durationSec": 5,
+          "style": "outline",
+          "durationMode": "full"
+        },
+        {
+          "x": 700,
+          "fontSize": 98,
+          "text": "222",
+          "color": "#FFFFFF",
+          "startSec": 0,
+          "y": 343,
+          "scope": "from-prehook",
+          "durationSec": 5,
+          "style": "outline",
+          "durationMode": "full"
+        },
+        {
+          "text": "11:11",
+          "x": 380,
+          "y": 1481,
+          "fontSize": 98,
+          "color": "#FFFFFF",
+          "style": "outline",
+          "scope": "hook-body",
+          "startSec": 0,
+          "durationMode": "full",
+          "durationSec": 5
+        },
+        {
+          "text": "11:11",
+          "x": 700,
+          "y": 1481,
+          "fontSize": 98,
+          "color": "#FFFFFF",
+          "style": "outline",
+          "scope": "hook-body",
+          "startSec": 0,
+          "durationMode": "full",
+          "durationSec": 5
+        },
+        {
+          "text": "2027",
+          "x": 540,
+          "y": 1413,
+          "fontSize": 96,
+          "color": "#FFD700",
+          "style": "outline",
+          "scope": "hook-body",
+          "startSec": 0,
+          "durationMode": "full",
+          "durationSec": 5
+        }
+      ],
+      "updatedAt": "2026-12-18T21:44:11.740Z"
+    }
+  ]
 }
