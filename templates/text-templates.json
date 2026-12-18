@@ -1,0 +1,56 @@
+{
+    "updatedAt":  "2026-12-18T20:58:26.761Z",
+    "templates":  [
+                      {
+                          "updatedAt":  "2026-12-18T20:58:26.761Z",
+                          "name":  "Números 222 + 555 (Laterais)",
+                          "id":  "tpl_num_222_555",
+                          "texts":  [
+                                        {
+                                            "x":  185,
+                                            "fontSize":  96,
+                                            "text":  "222",
+                                            "color":  "#FFFFFF",
+                                            "startSec":  0,
+                                            "y":  525,
+                                            "scope":  "from-prehook",
+                                            "durationSec":  5,
+                                            "style":  "outline",
+                                            "durationMode":  "full"
+                                        },
+                                        {
+                                            "x":  895,
+                                            "fontSize":  96,
+                                            "text":  "555",
+                                            "color":  "#FFFFFF",
+                                            "startSec":  0,
+                                            "y":  525,
+                                            "scope":  "from-prehook",
+                                            "durationSec":  5,
+                                            "style":  "outline",
+                                            "durationMode":  "full"
+                                        }
+                                    ]
+                      },
+                      {
+                          "updatedAt":  "2026-12-18T20:58:26.761Z",
+                          "name":  "Número 111 (Esquerda)",
+                          "id":  "tpl_num_111",
+                          "texts":  [
+                                        {
+                                            "x":  185,
+                                            "fontSize":  96,
+                                            "text":  "111",
+                                            "color":  "#FFFFFF",
+                                            "startSec":  0,
+                                            "y":  525,
+                                            "scope":  "from-prehook",
+                                            "durationSec":  5,
+                                            "style":  "outline",
+                                            "durationMode":  "full"
+                                        }
+                                    ]
+                      }
+                  ],
+    "version":  1
+}
