@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T22:48:51.733Z",
+  "updatedAt": "2026-12-19T04:53:00.621Z",
   "templates": [
     {
       "updatedAt": "2026-12-18T20:58:26.761Z",
@@ -130,6 +130,37 @@
         }
       ],
       "updatedAt": "2026-12-18T22:48:51.226Z"
+    },
+    {
+      "id": "tpl_1797655980108_iehw",
+      "name": "BÁSICO",
+      "texts": [
+        {
+          "x": 540,
+          "fontSize": 50,
+          "text": "222",
+          "color": "#FFFFFF",
+          "startSec": 0,
+          "y": 1169,
+          "scope": "from-prehook",
+          "durationSec": 5,
+          "style": "outline",
+          "durationMode": "full"
+        },
+        {
+          "text": "This video contains blessings, claim them!",
+          "x": 540,
+          "y": 334,
+          "fontSize": 36,
+          "color": "#FFFFFF",
+          "style": "outline",
+          "scope": "from-prehook",
+          "startSec": 0,
+          "durationMode": "full",
+          "durationSec": 5
+        }
+      ],
+      "updatedAt": "2026-12-19T04:53:00.109Z"
     }
   ]
 }
