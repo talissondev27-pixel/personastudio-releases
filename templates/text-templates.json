@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T04:53:00.621Z",
+  "updatedAt": "2026-12-31T16:49:37.073Z",
   "templates": [
     {
       "updatedAt": "2026-12-18T20:58:26.761Z",
@@ -161,6 +161,49 @@
         }
       ],
       "updatedAt": "2026-12-19T04:53:00.109Z"
+    },
+    {
+      "id": "tpl_1798735776620_b5jv",
+      "name": "video",
+      "texts": [
+        {
+          "x": 540,
+          "fontSize": 76,
+          "text": "222",
+          "color": "#FFD700",
+          "startSec": 0,
+          "y": 1498,
+          "scope": "hook-body",
+          "durationSec": 5,
+          "style": "outline",
+          "durationMode": "full"
+        },
+        {
+          "text": "If you are seeing this on Jan 01, 02  or\n03, It's a Sign.",
+          "x": 540,
+          "y": 329,
+          "fontSize": 36,
+          "color": "#FFFFFF",
+          "style": "outline",
+          "scope": "from-prehook",
+          "startSec": 0,
+          "durationMode": "custom",
+          "durationSec": 16
+        },
+        {
+          "text": "🇺🇸",
+          "x": 209,
+          "y": 720,
+          "fontSize": 100,
+          "color": "#FFFFFF",
+          "style": "outline",
+          "scope": "hook-body",
+          "startSec": 0,
+          "durationMode": "full",
+          "durationSec": 5
+        }
+      ],
+      "updatedAt": "2026-12-31T16:49:36.620Z"
     }
   ]
 }
